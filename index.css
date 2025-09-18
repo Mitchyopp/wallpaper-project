@@ -1,4 +1,9 @@
 * {
-  color: red;
-  background-color: black;
+  background-color: #242222;
+  color: #c918be;
+}
+
+#header {
+  display: inline-block;
+  text-align: center;
 }
