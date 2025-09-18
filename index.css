@@ -1,9 +1,30 @@
 * {
   background-color: #242222;
   color: #c918be;
+  font-family: "Comic Sans MS", Arial;
 }
 
-#header {
-  display: inline-block;
+#header h1 {
   text-align: center;
+}
+
+#nav {
+  text-align: center;
+}
+
+.title {
+  text-align: center;
+}
+
+.download {
+  text-align: center;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.wallpaper {
+  height: 500px;
+  width: 1000px;
+  margin: auto;
+  display: block;
 }
